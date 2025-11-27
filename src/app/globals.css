@@ -1,0 +1,171 @@
+/*******************************************
+ * CREATE NOTE CONTAINER
+ *******************************************/
+.notes {
+  background: #ffffff;
+  padding: 20px 22px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.10);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+/*******************************************
+ * TEXTAREA (INPUT FIELD)
+ *******************************************/
+.notes textarea {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 15px;
+  border-radius: 12px;
+  border: 1px solid #d4d4d4;
+  background: #fafafa;
+  resize: none;
+  line-height: 1.45;
+  transition: 0.25s ease;
+}
+
+.notes textarea:focus {
+  border-color: #7ca8ff;
+  background: #ffffff;
+  outline: none;
+  box-shadow: 0 0 8px rgba(100, 150, 255, 0.35);
+}
+
+/*******************************************
+ * FOOTER ROW (CHAR COUNT + SAVE BUTTON)
+ *******************************************/
+.note-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 6px;
+}
+
+.note-footer span {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/*******************************************
+ * SAVE BUTTON
+ *******************************************/
+.note-footer button {
+  padding: 10px 22px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: #ffffff;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.35);
+}
+
+.note-footer button:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 8px 18px rgba(59, 130, 246, 0.45);
+}
+
+/*******************************************
+ * STICKY NOTE TEXT (INSIDE NOTES)
+ *******************************************/
+.sticky-note-text {
+  font-size: 16px;
+  font-weight: 700;
+  color: #000000;
+  line-height: 1.5;
+  letter-spacing: 0.3px;
+
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  text-shadow:
+    0 0.7px 1.4px rgba(0, 0, 0, 0.25),
+    0 0 1px rgba(0, 0, 0, 0.25);
+}
+
+/*******************************************
+ * STICKY NOTE CARD (RENDERED NOTE)
+ *******************************************/
+.sticky-note,
+.p-3.rounded-md.shadow-md {
+  padding: 20px 18px !important;
+  min-height: 150px;
+  border-radius: 14px !important;
+
+  background: #fffaf0;
+  background-image: radial-gradient(rgba(0,0,0,0.03) 1px, transparent 1px);
+  background-size: 6px 6px;
+
+  box-shadow: 0 6px 18px rgba(0,0,0,0.16) !important;
+  border: 1px solid rgba(0,0,0,0.05);
+
+  position: relative;
+  transition: 0.3s ease;
+  word-break: break-word;
+}
+
+/* Hover floating effect */
+.sticky-note:hover {
+  transform: translateY(-4px) rotate(-0.4deg);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.20);
+}
+
+/*******************************************
+ * ACTION BUTTONS (EDIT + DELETE)
+ *******************************************/
+.flex.gap-2.absolute.top-2.right-2 button {
+  padding: 8px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  cursor: pointer;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+
+  box-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.14),
+    inset 0 0 0 0 rgba(255, 255, 255, 0.4);
+
+  color: white;
+  transition: 0.3s ease;
+}
+
+/* Hover */
+.flex.gap-2.absolute.top-2.right-2 button:hover {
+  transform: translateY(-2px) scale(1.04);
+  box-shadow:
+    0 6px 18px rgba(0, 0, 0, 0.25),
+    0 0 10px rgba(255, 255, 255, 0.25);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Active */
+.flex.gap-2.absolute.top-2.right-2 button:active {
+  transform: scale(0.97);
+}
+
+/*******************************************
+ * BUTTON COLORS (EDIT + DELETE)
+ *******************************************/
+.flex.gap-2.absolute.top-2.right-2 button.bg-blue-500 {
+  background: rgba(59, 130, 246, 0.8);
+}
+
+.flex.gap-2.absolute.top-2.right-2 button.bg-blue-500:hover {
+  background: rgba(37, 99, 235, 0.9);
+}
+
+.flex.gap-2.absolute.top-2.right-2 button.bg-red-500 {
+  background: rgba(239, 68, 68, 0.8);
+}
+
+.flex.gap-2.absolute.top-2.right-2 button.bg-red-500:hover {
+  background: rgba(220, 38, 38, 0.9);
+}
